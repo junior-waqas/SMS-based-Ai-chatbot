@@ -1,0 +1,24 @@
+{
+  "name": "fyp-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node -r dotenv/config app.js",
+    "dev": "nodemon -r dotenv/config  app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "openai": "^5.19.1",
+    "socket.io": "^4.8.1",
+    "sqlite3": "^5.1.7",
+    "twilio": "^5.8.2"
+  }
+}
